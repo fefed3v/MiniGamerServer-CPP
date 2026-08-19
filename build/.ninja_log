@@ -1,0 +1,9 @@
+# ninja log v7
+27	671	8088865594801183	CMakeFiles/CppGameServer.dir/src/main.cpp.obj	14229fe0814e21ee
+846	1053	8088865602999664	CppGameServer.exe	76fdf1c29d6e149e
+32	843	8088865594860825	CMakeFiles/CppGameServer.dir/src/Server.cpp.obj	5719b9d6c3ed76af
+38	596	8088865594916853	CMakeFiles/CppGameServer.dir/src/Player.cpp.obj	bd9c2ffb9c0171a7
+25	816	8088867530590902	CMakeFiles/CppGameServer.dir/src/main.cpp.obj	14229fe0814e21ee
+38	867	8088867530716007	CMakeFiles/CppGameServer.dir/src/CommandManager.cpp.obj	bc19017d3f9519c3
+32	912	8088867530656000	CMakeFiles/CppGameServer.dir/src/Server.cpp.obj	5719b9d6c3ed76af
+913	1061	8088867539464100	CppGameServer.exe	69f4093b4744cd04

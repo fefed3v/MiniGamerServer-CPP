@@ -1,0 +1,3 @@
+C:/Users/Pichau/Desktop/Fernando/MiniGamerServer CPP/build/CMakeFiles/CppGameServer.dir
+C:/Users/Pichau/Desktop/Fernando/MiniGamerServer CPP/build/CMakeFiles/edit_cache.dir
+C:/Users/Pichau/Desktop/Fernando/MiniGamerServer CPP/build/CMakeFiles/rebuild_cache.dir
