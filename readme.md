@@ -1,6 +1,6 @@
 Comandos:
 
 connect [name] <br>
-disconnect [id]
-players
+disconnect [id] <br>
+players <br>
 stop
