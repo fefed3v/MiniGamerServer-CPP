@@ -3,7 +3,7 @@ cmake -S . -B build <br>
 cmake --build build <br>
 
 Comando para testar o gamer: <br>
-.\build\Debug\CppGameServer.exe
+.\build\CppGameServer.exe
 
 Comandos: <br>
 connect [name] <br>
